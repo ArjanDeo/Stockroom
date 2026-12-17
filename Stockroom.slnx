@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Stockroom.API/Stockroom.API.csproj" />
+    <Project Path="src/Stockroom.DataAccess/Stockroom.DataAccess.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,30 @@
+@Stockroom.API_HostAddress = http://localhost:5258
+
+POST {{Stockroom.API_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "george@example.com",
+  "password": "Pass123$"
+}
+
+###
+
+POST {{Stockroom.API_HostAddress}}/api/auth/login?useCookies=true
+Content-Type: application/json
+
+{
+  "email": "george@example.com",
+  "password": "Pass123$"
+}
+
+###
+
+GET {{Stockroom.API_HostAddress}}/api/account/me
+Accept: application/json
+
+###
+
+POST {{Stockroom.API_HostAddress}}/api/account/logout
+
+###
